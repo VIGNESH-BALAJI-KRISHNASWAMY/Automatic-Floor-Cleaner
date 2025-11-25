@@ -1,0 +1,2 @@
+Using a Renesas RL78/G13 evaluation board, controlled two DC gear motors through an L293D H-bridge and read distance from an ultrasonic sensor to avoid obstacles while the robot moved around a small area. The firmware, written in C using the Renesas RL78 toolchain (CS+), used GPIO, ADC and timer-based PWM to read sensors and drive the motors autonomously.
+Hardware & tools: RL78/G13 eval board, L293D H-bridge, DC motors, ultrasonic sensor, C in Renesas e2studio/CS+, GPIO, ADC, PWM.
